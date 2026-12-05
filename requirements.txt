@@ -2,5 +2,5 @@
 # Transitive packages resolve from these; pip-audit in CI scans the tree.
 fastapi==0.115.6
 uvicorn==0.34.0
-httpx==0.28.1
+httpx==0.29.0
 reportlab==4.2.5
